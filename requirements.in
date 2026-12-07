@@ -1,0 +1,21 @@
+python==3.10.*
+
+# Data manipulation
+pandas
+numpy
+
+# Visualisation
+matplotlib
+seaborn
+
+# Machine learning
+scikit-learn
+
+# Gradient boosting
+xgboost
+
+# Deep learning
+tensorflow
+
+# Standalone Keras (optional if using TensorFlow's bundled Keras)
+keras
